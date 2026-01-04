@@ -1,0 +1,24 @@
+[
+  {
+    "input":
+  {
+    "FuzzyNumber": "ACC-0000010778",
+    "OnlyMasterCustomer": 0,
+    "OrderFields": [],
+    "PageNo": 1,
+    "PageSize": 15
+  },
+  "expected": "ACC-0000010778"
+  },
+  {
+    "input":
+  {
+    "FuzzyNumber": "ACC-0000035756",
+    "OnlyMasterCustomer": 0,
+    "OrderFields": [],
+    "PageNo": 1,
+    "PageSize": 15
+  },
+  "expected": "ACC-0000035756"
+  }
+  ]

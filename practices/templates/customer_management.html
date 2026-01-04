@@ -1,0 +1,296 @@
+<!-- 声明文档类型为HTML5 -->
+<!DOCTYPE html>
+<!-- 设置HTML文档语言为中文（中国大陆） -->
+<html lang="zh-CN">
+<head>
+    <!-- 设置字符编码为UTF-8，确保中文字符正常显示 -->
+    <meta charset="UTF-8">
+    <!-- 设置视口属性，使页面在不同设备上有良好的响应式显示 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 设置页面标题为"客户管理" -->
+    <title>客户管理</title>
+    <!-- 内联CSS样式定义 -->
+    <style>
+        /* 全局样式设置 */
+        body {
+            font-family: Arial, sans-serif; /* 设置字体为Arial或类似无衬线字体 */
+            background-color: #f4f4f4; /* 设置页面背景色为浅灰色 */
+            margin: 0; /* 移除默认外边距 */
+            padding: 0; /* 移除默认内边距 */
+        }
+        /* 页面头部样式 */
+        .header {
+            background-color: #333; /* 设置头部背景色为深灰色 */
+            color: white; /* 设置头部文字颜色为白色 */
+            padding: 1rem; /* 设置内边距为1rem */
+            display: flex; /* 使用flex布局 */
+            justify-content: space-between; /* 两端对齐，标题和登出按钮分别在两端 */
+            align-items: center; /* 垂直居中对齐 */
+        }
+        /* 头部标题样式 */
+        .header h1 {
+            margin: 0; /* 移除标题默认外边距 */
+        }
+        /* 登出按钮样式 */
+        .logout-btn {
+            background-color: #f44336; /* 设置按钮背景色为红色 */
+            color: white; /* 设置按钮文字颜色为白色 */
+            border: none; /* 移除按钮边框 */
+            padding: 0.5rem 1rem; /* 设置按钮内边距 */
+            border-radius: 4px; /* 设置按钮圆角 */
+            cursor: pointer; /* 设置鼠标悬停时显示手型图标 */
+            text-decoration: none; /* 移除链接默认下划线 */
+        }
+        /* 登出按钮悬停效果 */
+        .logout-btn:hover {
+            background-color: #d32f2f; /* 悬停时背景色变为更深的红色 */
+        }
+        /* 主内容容器样式 */
+        .container {
+            max-width: 1200px; /* 设置最大宽度为1200px */
+            margin: 2rem auto; /* 设置上下外边距为2rem，左右自动居中 */
+            padding: 0 2rem; /* 设置左右内边距为2rem */
+        }
+        /* 欢迎信息样式 */
+        .welcome-message {
+            margin-bottom: 1.5rem; /* 设置底部外边距为1.5rem */
+            color: #333; /* 设置文字颜色为深灰色 */
+        }
+        /* 查询表单样式 */
+        .search-form {
+            background-color: white; /* 表单背景色为白色 */
+            padding: 1.5rem; /* 内边距为1.5rem */
+            margin-bottom: 1.5rem; /* 底部外边距为1.5rem */
+            border-radius: 4px; /* 设置圆角 */
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* 添加阴影效果 */
+            display: flex; /* 使用flex布局 */
+            align-items: center; /* 垂直居中对齐 */
+            gap: 1rem; /* 元素间距为1rem */
+        }
+        /* 表单标签样式 */
+        .search-form label {
+            font-weight: bold; /* 文字加粗 */
+            color: #333; /* 文字颜色为深灰色 */
+        }
+        /* 输入框样式 */
+        .search-form input[type="text"] {
+            padding: 0.5rem 1rem; /* 内边距为0.5rem 1rem */
+            border: 1px solid #ddd; /* 边框为1px灰色 */
+            border-radius: 4px; /* 设置圆角 */
+            font-size: 1rem; /* 字体大小为1rem */
+            width: 300px; /* 宽度为300px */
+        }
+        /* 提交按钮样式 */
+        .search-form button {
+            background-color: #4CAF50; /* 按钮背景色为绿色 */
+            color: white; /* 按钮文字颜色为白色 */
+            border: none; /* 移除边框 */
+            padding: 0.5rem 1.5rem; /* 内边距为0.5rem 1.5rem */
+            border-radius: 4px; /* 设置圆角 */
+            cursor: pointer; /* 鼠标悬停显示手型图标 */
+            font-size: 1rem; /* 字体大小为1rem */
+        }
+        /* 提交按钮悬停效果 */
+        .search-form button:hover {
+            background-color: #45a049; /* 悬停时背景色变为更深的绿色 */
+        }
+        /* 表格样式设置 */
+        table {
+            width: 100%;           /* 表格宽度占满容器 */
+            border-collapse: collapse; /* 表格边框合并 */
+            margin: 20px 0;        /* 表格上下外边距为20px */
+            background-color: white; /* 表格背景色为白色 */
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* 表格阴影效果 */
+        }
+        
+        table th, table td {
+            padding: 12px;         /* 单元格内边距为12px */
+            text-align: left;      /* 文本左对齐 */
+            border-bottom: 1px solid #ddd; /* 单元格底部边框 */
+        }
+        
+        table th {
+            background-color: #4CAF50; /* 表头背景色为绿色 */
+            color: white;          /* 表头文字颜色为白色 */
+            font-weight: bold;     /* 表头文字加粗 */
+        }
+        
+        table tr:hover {
+            background-color: #f5f5f5; /* 鼠标悬停时行背景色变化 */
+        }
+        
+        /* 定义列宽 */
+        th:nth-child(1), td:nth-child(1) { width: 5%; }
+        th:nth-child(2), td:nth-child(2) { width: 15%; }
+        th:nth-child(3), td:nth-child(3) { width: 15%; }
+        th:nth-child(4), td:nth-child(4) { width: 25%; }
+        th:nth-child(5), td:nth-child(5) { width: 15%; }
+        th:nth-child(6), td:nth-child(6) { width: 25%; }
+        
+        /* 状态标签样式 */
+        .status-badge {
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        .status-vip { background-color: #ff9800; color: white; }
+        .status-high { background-color: #2196f3; color: white; }
+        .status-medium { background-color: #4caf50; color: white; }
+        .status-low { background-color: #9e9e9e; color: white; }
+        /* 登录成功提示信息样式 */
+        .success-message {
+            background-color: #4CAF50; /* 背景色为绿色 */
+            color: white; /* 文字颜色为白色 */
+            padding: 1rem; /* 内边距为1rem */
+            margin-bottom: 1.5rem; /* 底部外边距为1.5rem */
+            border-radius: 4px; /* 设置圆角 */
+            text-align: center; /* 文字居中对齐 */
+        }
+        
+        /* 错误信息样式 */
+        .error-message {
+            background-color: #f44336; /* 背景色为红色 */
+            color: white; /* 文字颜色为白色 */
+            padding: 1rem; /* 内边距为1rem */
+            margin-bottom: 1.5rem; /* 底部外边距为1.5rem */
+            border-radius: 4px; /* 设置圆角 */
+            text-align: center; /* 文字居中对齐 */
+        }
+    </style>
+</head>
+<body>
+    <!-- 页面头部 -->
+    <div class="header">
+        <h1>客户管理系统</h1> <!-- 页面标题 -->
+        <!-- 登出按钮，使用Flask的url_for函数生成指向logout路由的链接 -->
+        <a href="{{ url_for('logout') }}" class="logout-btn">登出</a>
+    </div>
+    
+    <!-- 主内容区域 -->
+    <div class="container">
+        <!-- 登录成功提示信息，使用Jinja2模板语法动态显示当前登录用户名 -->
+        <div class="success-message">登录成功，欢迎回来，{{ username }}！</div>
+        
+        <!-- 错误信息显示 -->
+        {% if error %}
+        <div class="error-message">
+            <strong>错误：</strong>{{ error }}
+        </div>
+        {% endif %}
+        
+        <!-- 调试信息已移除 -->
+        
+        <!-- 最终版查询功能，直接使用JavaScript控制URL跳转 -->
+        <div style="margin-bottom: 1rem;">
+            <input type="text" id="account_input" placeholder="请输入账号编号" value="{{ request.args.get('account_number', '') }}">
+            <button onclick="performSearch()">查询</button>
+        </div>
+        
+        <script>
+            // 执行查询函数 - 最简单可靠的参数传递方式
+            function performSearch() {
+                // 获取输入框值并去除首尾空格
+                const accountNumber = document.getElementById('account_input').value.trim();
+                
+                // 构建完整URL
+                const baseUrl = '/customer_management';
+                const finalUrl = accountNumber ? `${baseUrl}?account_number=${encodeURIComponent(accountNumber)}` : baseUrl;
+                
+                // 直接跳转，绕过任何可能的表单提交问题
+                window.location.href = finalUrl;
+            }
+        </script>
+        
+        <!-- 添加清空按钮 -->
+        {% if request.args.get('account_number') %}
+        <a href="{{ url_for('customer_management') }}" style="margin-left: 1rem; color: #666;">清空查询</a>
+        {% endif %}
+        
+        <!-- 显示查询结果统计 -->
+        <div class="result-stats">
+            {% if request.args.get('account_number') %}
+            <p>查询结果: 共 {{ customers|length }} 条记录 (账号: {{ request.args.get('account_number') }})</p>
+            {% else %}
+            <p>查询结果: 共 {{ customers|length }} 条记录 (全部)</p>
+            {% endif %}
+        </div>
+        
+        <!-- 添加CSS样式 -->
+        <style>
+            .result-stats {
+                margin: 10px 0;
+                padding: 10px;
+                background-color: #e8f5e9;
+                border-radius: 4px;
+                color: #2e7d32;
+                font-size: 14px;
+            }
+        </style>
+        
+        <!-- 客户列表标题 -->
+        <div class="welcome-message">
+            <h2>客户列表</h2>
+            {% if request.args.get('account_number') %}
+            <p>搜索结果：账号「{{ request.args.get('account_number') }}」</p>
+            {% endif %}
+        </div>
+        
+        <!-- 客户数据表格 -->
+        <table>
+            <!-- 表格头部定义列标题 -->
+            <thead>
+                <tr>
+                    <th>ID</th>                <!-- 客户ID列 -->
+                    <th>账号编号</th>          <!-- 账号编号列 -->
+                    <th>客户名称</th>          <!-- 客户名称列 -->
+                    <th>等级信息</th>          <!-- 等级信息列 -->
+                    <th>售后服务时间</th>      <!-- 售后服务时间列 -->
+                    <th>合作背景</th>          <!-- 合作背景列 -->
+                </tr>
+            </thead>
+            <!-- 表格主体，使用Jinja2模板的for循环遍历customers列表 -->
+            <tbody>
+                {% if customers %}
+                {% for customer in customers %}
+                <tr>
+                    <!-- 动态显示每个客户的信息 -->
+                    <td>{{ customer.id }}</td>
+                    <td>{{ customer.account_number }}</td>
+                    <td>{{ customer.name|default('N/A') }}</td>
+                    <td>
+                        <div>初始: {{ customer.first_level }}</div>
+                        <div>当前: 
+                            {% if customer.now_level == 'VIP' %}
+                                <span class="status-badge status-vip">{{ customer.now_level }}</span>
+                            {% elif customer.now_level == '高级' %}
+                                <span class="status-badge status-high">{{ customer.now_level }}</span>
+                            {% elif customer.now_level == '中级' %}
+                                <span class="status-badge status-medium">{{ customer.now_level }}</span>
+                            {% else %}
+                                <span class="status-badge status-low">{{ customer.now_level }}</span>
+                            {% endif %}
+                        </div>
+                    </td>
+                    <td>{{ customer.after_sales_service_time }}</td>
+                    <td>{{ customer.cooperate_background }}</td>
+                </tr>
+                {% endfor %}
+                {% else %}
+                <tr>
+                    <td colspan="6" style="text-align: center; color: #666;">
+                        {% if request.args.get('account_number') %}
+                        未找到匹配的账号
+                        {% else %}
+                        暂无客户数据
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endif %}
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

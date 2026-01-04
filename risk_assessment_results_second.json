@@ -1,0 +1,173 @@
+[
+  {
+    "request_payload": {
+      "ContentNoteletChildren": "携程目前商机都在推进阶段：   1、CDN项目刚完成投标 2、短信项目推进续约投标 3、海外云基础建设项目进行框架应答中 4、H20项目处于报价阶段 5、大数据迁移项目本周暂未推进",
+      "KeyProgress": "豆包用量预计6月底达4亿tokens"
+    },
+    "response": {
+      "ResponseMetadata": {
+        "RequestId": "202506111124262848C54244FB7E981DDD"
+      },
+      "Result": {
+        "RiskType": "other",
+        "RiskReasons": [
+          "902"
+        ],
+        "ImportantRiskDisclosure": "大数据迁移项目本周暂未推进，需关注其后续进展；同时需关注客户豆包用量预计6月底达4亿tokens是否能达成。"
+      }
+    }
+  },
+  {
+    "request_payload": {
+      "ContentNoteletChildren": "腾云IDC+京东云业务迁移项目跟进 项目整体进度 90%，当前MRR：200万 1、业务割接【80%】： 1.1   SDMK业务【50%】完成计划内第一阶段异步网关、高性能割接； 1.2 AA业务【",
+      "KeyProgress": "1、大数据迁移：完成90%割接，交付业务与独立业务剩余任务依赖全域平台，推迟到下周与全域平台整体割接   2、业务迁移：中台业务整体割接接近尾声，计划下周完成整体割接工作"
+    },
+    "response": {
+      "ResponseMetadata": {
+        "RequestId": "202506111124304CDA672873DD6B15EE6D"
+      },
+      "Result": {
+        "RiskType": "other",
+        "RiskReasons": [
+          "902"
+        ],
+        "ImportantRiskDisclosure": "腾云IDC+京东云业务迁移项目整体进度90%，当前MRR为200万。业务割接完成80%，其中，SDMK业务完成计划内第一阶段异步网关、高性能割接的50%；AA业务完成95%。大数据迁移完成90%割接，交付业务与独立业务剩余任务依赖全域平台，推迟到下周与全域平台整体割接。中台业务整体割接接近尾声，计划下周完成整体割接工作。"
+      }
+    }
+  },
+  {
+    "request_payload": {
+      "ContentNoteletChildren": "【整体进展】10%   【本周进展】本周开始二级业务环境搭建和迁移准备 1. 中台（C++）部分：   （1）本周计划：开始迁移二级服务（预计5台左右）。进一步验证后对CTO汇报才能推动专线拉通事宜；",
+      "KeyProgress": "5月：完成试点后端业务迁移 6月：完成中台和Ucloud具体业务迁移 7月：完成中台/业务割接"
+    },
+    "response": {
+      "ResponseMetadata": {
+        "RequestId": "2025061111243805690319CF0D3932A986"
+      },
+      "Result": {
+        "RiskType": "",
+        "ImportantRiskDisclosure": ""
+      }
+    }
+  },
+  {
+    "request_payload": {
+      "ContentNoteletChildren": "一、hpc高性能计算业务（55w MRR）迁移 【整体进度】35% 【本周进展】解决ssh互信问题，新开十台192C裸金属实例完成上线，开始业务流量测试   1. 适配测试：配合客户验证，确定前期ss",
+      "KeyProgress": "4月：HPC开始进行验证；营销确定迁移方案   5月：HPC完成业务适配；营销确定迁移批次； 6月：HPC完成割接；营销完成第一批次割接 7月：营销完成第二批次割接；开始进行车联网和研发模块迁移   "
+    },
+    "response": {
+      "ResponseMetadata": {
+        "RequestId": "202506111124423F4786455ABA27D3ACF0"
+      },
+      "Result": {
+        "RiskType": "",
+        "ImportantRiskDisclosure": ""
+      }
+    }
+  },
+  {
+    "request_payload": {
+      "ContentNoteletChildren": "【整体进度】 50%   【本周进展】银联云第一期ECS部分迁移完成，容器部分迁移进行中。 1.   银联云测试环境（主站预发和测试）迁移（总200台，迁150台）：ECS部署部分基本迁移完成，容器化",
+      "KeyProgress": "2月：确定迁移里程碑和计划 3月：开始部分业务割接 4月：完成部分一期业务迁移 6月：完成一期业务割接"
+    },
+    "response": {
+      "ResponseMetadata": {
+        "RequestId": "20250611112447E6E4E8EBD9B877DDBBC9"
+      },
+      "Result": {
+        "RiskType": "other",
+        "RiskReasons": [
+          "902"
+        ],
+        "ImportantRiskDisclosure": "当前业务整体进度为50%，银联云第一期ECS部分迁移完成，容器部分迁移进行中。银联云测试环境（主站预发和测试）迁移（总200台，迁150台），ECS部署部分基本迁移完成，容器化部署部分正在进行。客户关键进展为2月确定迁移里程碑和计划，3月开始部分业务割接，4月完成部分一期业务迁移，6月完成一期业务割接。在迁移过程中可能存在未知的潜在风险。"
+      }
+    }
+  },
+  {
+    "request_payload": {
+      "ContentNoteletChildren": "【整体进展】40%   【本周进展】完成TOS数据迁移 1. TOS迁移整体情况 （1）完成全部TOS数据迁移：本周完成160T存储资源迁移，迁移数据总量约1340T；   （2）其他账号数据量约10",
+      "KeyProgress": "4月：完成资源梳理，迁移试点验证   5月：完成80%对象存储资源迁移，逐步进行计算资源迁移 6月 - 7月：完成业务割接"
+    },
+    "response": {
+      "ResponseMetadata": {
+        "RequestId": "20250611112454F573CE11556953969CA0"
+      },
+      "Result": {
+        "RiskType": "other",
+        "RiskReasons": [
+          "902"
+        ],
+        "ImportantRiskDisclosure": "项目整体进展40%，本周完成全部TOS数据迁移，迁移160T存储资源，迁移数据总量约1340T，其他账号数据量约100T。客户关键进展为4月完成资源梳理和迁移试点验证，5月完成80%对象存储资源迁移并逐步进行计算资源迁移，6 - 7月完成业务割接。目前跟进记录和关键进展中未体现明确的风险触发信息，但在项目推进过程中可能存在未知因素影响后续计划。"
+      }
+    }
+  },
+  {
+    "request_payload": {
+      "ContentNoteletChildren": "【整体进展】30%   目前处于TSP 2.5业务调试测试阶段  【本周进展】： 1.   QA业务测试环境mysql、redis、vedb资源已完成创建 2. 完成redis数据同步 3. 完成Ve",
+      "KeyProgress": "5 - 8月：完成TSP 2.5系统 QA业务测试环境系统迁移 9月底前：完成TSP 3.0系统 测试及生产环境迁移"
+    },
+    "response": {
+      "ResponseMetadata": {
+        "RequestId": "202506111125021EC21582967C5299C9C9"
+      },
+      "Result": {
+        "RiskType": "other",
+        "RiskReasons": [
+          "902"
+        ],
+        "ImportantRiskDisclosure": "目前项目整体进展30%，处于TSP 2.5业务调试测试阶段。本周完成了QA业务测试环境mysql、redis、vedb资源创建，redis数据同步和Vedb数据同步。客户关键进展为5 - 8月完成了TSP 2.5系统QA业务测试环境系统迁移，9月底前计划完成TSP 3.0系统测试及生产环境迁移。由于项目处于测试阶段，在后续测试、迁移等环节可能面临各种不确定因素，存在一定未知风险。"
+      }
+    }
+  },
+  {
+    "request_payload": {
+      "ContentNoteletChildren": "【整体进展】65%   【本周进展】完成职微你业务系统迁移，割接顺利成功 【关注事项】 1.   巡店业务要数据库订阅（polarDB->自建PG)，火山DTS预计Q4支持，导致割接延期：备用方案确定",
+      "KeyProgress": "3月：完成嗨探测试、全民经济人业务系统迁移割接 4月：完成CRM    益餐、沃才、灵心业务、CRM 、益餐、灵心业务系统割接 5月：完成橙聘、翘才，乐才、大客户、职微你业务、大客户业务系统割接 6月"
+    },
+    "response": {
+      "ResponseMetadata": {
+        "RequestId": "2025061111251296F19FE09449869F09A6"
+      },
+      "Result": {
+        "RiskType": "other",
+        "RiskReasons": [
+          "902"
+        ],
+        "ImportantRiskDisclosure": "巡店业务要进行数据库订阅（polarDB->自建PG），但火山DTS预计Q4才支持，这将导致割接延期，目前备用方案正在确定中。客户关键进展计划为3月完成嗨探测试、全民经济人业务系统迁移割接；4月完成CRM、益餐、沃才、灵心业务系统割接；5月完成橙聘、翘才、乐才、大客户、职微你业务、大客户业务系统割接；6月有相关计划。"
+      }
+    }
+  },
+  {
+    "request_payload": {
+      "ContentNoteletChildren": "【本周关键进展】   1、【快手RTA迁移】本周与得物rta负责人丁玉成、夏菁沟通快手RTA业务迁移测试情况，测试结果符合预期，明确迁移意愿。本次将快手RTA业务从阿里云杭州到火山华北2迁移目标降低投",
+      "KeyProgress": "1、【快手RTA迁移】快手RTA迁移测试完成，准备正式启动迁移，CSM组织迁移期间重保支持   2、【算法GPU项目】：支撑得物算法团队完成20台4090切换H20 3、【稳定性共建】与得物NOC团队"
+    },
+    "response": {
+      "ResponseMetadata": {
+        "RequestId": "202506111125187C081DB3B1774A0A0E6F"
+      },
+      "Result": {
+        "RiskType": "",
+        "ImportantRiskDisclosure": ""
+      }
+    }
+  },
+  {
+    "request_payload": {
+      "ContentNoteletChildren": "1.   阿里GPU项目计算稳定性治理专项 通过集中解决机器故障问题，近期故障率大幅下降，专项治理成效显著，已知故障均修复 【故障一】宿主机宕机伴随kernel   panic：已全量完成热补丁修复，",
+      "KeyProgress": "1、阿里GPU项目计算稳定性治理专项，保障机器资源稳定可用，提升客户满意度   2、关键需求对接 3、故障机器SLA口径，协助商务减少损失"
+    },
+    "response": {
+      "ResponseMetadata": {
+        "RequestId": "20250611112521731D94A4EBF82F99BE92"
+      },
+      "Result": {
+        "RiskType": "other",
+        "RiskReasons": [
+          "301"
+        ],
+        "ImportantRiskDisclosure": "阿里GPU项目此前存在宿主机宕机伴随kernel panic的故障问题，对项目计算稳定性造成影响，但目前已全量完成热补丁修复，修复后未出现问题。项目通过集中解决机器故障问题，近期故障率大幅下降，保障了机器资源稳定可用，提升了客户满意度，同时在关键需求对接和故障机器SLA口径方面开展工作以协助商务减少损失。"
+      }
+    }
+  }
+]
