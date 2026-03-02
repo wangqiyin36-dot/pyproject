@@ -1,0 +1,24 @@
+# Appium测试配置
+
+# 设备配置
+device:
+  platformName: "Android"  # 平台名称，Android或iOS
+  platformVersion: "13"     # 平台版本
+  deviceName: "emulator-5554"  # 设备名称
+  udid: "emulator-5554"        # 设备唯一标识符
+
+# App配置
+app:
+  appPackage: "com.example.app"  # App包名
+  appActivity: ".MainActivity"  # App启动Activity
+  appPath: "path/to/your/app.apk"  # App安装包路径
+
+# Appium服务器配置
+appium:
+  server_url: "http://127.0.0.1:4723/wd/hub"  # Appium服务器地址
+  wait_timeout: 30  # 等待超时时间（秒）
+
+# 测试配置
+test:
+  implicit_wait: 10  # 隐式等待时间（秒）
+  explicit_wait: 20  # 显式等待时间（秒）

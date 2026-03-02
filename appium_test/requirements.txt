@@ -1,0 +1,22 @@
+# Appium测试项目依赖
+
+# Appium Python客户端
+Appium-Python-Client==2.10.0
+
+# Selenium（Appium依赖）
+selenium==4.15.0
+
+# 测试框架
+pytest==7.4.3
+pytest-html==3.1.1
+pytest-xdist==3.3.1
+
+# 数据处理
+python-dotenv==1.0.0
+pyyaml==6.0.1
+
+# 报告生成
+allure-pytest==2.13.2
+
+# 其他工具
+requests==2.31.0
