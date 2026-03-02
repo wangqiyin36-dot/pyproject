@@ -6,7 +6,7 @@
 
 import pytest
 import time
-from api_client import APIClient  # 导入我们修改的APIClient类，支持token认证
+from .api_client import APIClient  # 导入我们修改的APIClient类，支持token认证
 
 # 生成当前时间戳和日期
 # 用于请求头中的时间标识，符合API接口要求
