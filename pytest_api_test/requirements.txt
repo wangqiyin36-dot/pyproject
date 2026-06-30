@@ -1,4 +1,0 @@
-pytest
-requests
-PyYAML
-allure-pytest     # 可选，用于生成测试报告

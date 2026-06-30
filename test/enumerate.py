@@ -1,10 +1,12 @@
 #- iterable ：可迭代对象（列表、元组、字符串、字典等）
 #- start ：可选参数，索引的起始值，默认为0
 #enumerate(iterable, start=0)
+from typing import Any
+
+
 fruits = ['苹果', '香蕉', '橙子', '葡萄']
-for index, fruit in enumerate(fruits):
+for index,fruit in enumerate[str](fruits):
     print(f"索引 {index}: {fruit}")
-    print(f"第{index}个 {fruit}")
 
 word = 'Python'
 for index, char in enumerate(word):
@@ -13,9 +15,10 @@ for index, char in enumerate(word):
 person = [{'name': '张三', 'age': 25, 'city': '北京'},
           {'name': '李四', 'age': 30, 'city': '上海'},
           {'name': '王五', 'age': 28, 'city': '广州'}]
-for index, person_info in enumerate(person):
+for index, person_info in enumerate[dict[str, Any]](person):
     print(f"索引 {index}: 姓名={person_info['name']}, 年龄={person_info['age']}, 城市={person_info['city']}")
-
+name_list=[person_info['name'] for person_info in person]
+print(f"客户姓名列表: {name_list}")
 
 import os
 

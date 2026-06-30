@@ -23,10 +23,10 @@ def get_db_connection():
     try:
         # 创建数据库连接，指定主机、用户、密码、数据库名和端口
         conn = pymysql.connect(
-            host='fdbd:dc02:ff:1:2:225:139:17',
+            host='host',
             port=3306,
             user='eps_ldi_data_w',
-            password='9aBRREnIkKy6Kz0_R16NbhF3WLsNSOvD',
+            password='password',
             database='eps_ldi_data',
             charset='utf8mb4'  # 字符编码，支持中文
         )
